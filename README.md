@@ -1,2 +1,2 @@
-# smart-financial-analysis2026
+# smart-financial
 smart-financial-analysis
